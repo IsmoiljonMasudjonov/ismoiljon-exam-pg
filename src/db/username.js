@@ -1,0 +1,1 @@
+export const USERNAME = `select * from users where username = $1`;

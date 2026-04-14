@@ -1,0 +1,1 @@
+export const USERS = `select id, email, username, is_admin from users offset ($1 - 1) * $2 limit $2`;

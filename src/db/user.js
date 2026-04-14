@@ -1,0 +1,1 @@
+export const USER = `select is_admin from users where id = $1`;
