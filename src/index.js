@@ -47,7 +47,7 @@ app.post("/signup", async (req, res) => {
     }
     email = email.toLowerCase();
 
-    if ( (await query(USERNAME, username)) > 0){
+    if ( (await query(EMAIL, email)).length > 0){
         return res.status(401).send({message: `${email} - email already exists`});
     }
 
